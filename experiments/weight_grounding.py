@@ -36,7 +36,7 @@ Weight designs
                        reported in weight_grounding_anchored_ranges.csv.
 
 Usage
-  python experiments/weight_grounding.py --project /path/to/clarity-ress-reproducibility \
+  python experiments/weight_grounding.py --project /path/to/clarity-alert-routing \
       [--outputs outputs_corrected] [--scores robust_tier_*/private/specification_scores.csv] \
       [--designs primary,declared_ranges,declared_one_envelope,declared_widened_50pct,definitional_domain]
 
