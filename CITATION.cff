@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the article and this release."
 type: software
-title: "Routing medication safety concerns under finite capacity: code and aggregate results"
+title: "Closing the detection-to-action gap under finite human capacity: a pre-deployment test of safety-constrained alert routing: code and aggregate results"
 version: "1.0.0"
 date-released: "2026-11-14"
 license: MIT

@@ -1,8 +1,8 @@
-# Routing medication safety concerns under finite capacity
+# Safety-constrained alert routing under finite human capacity
 
 Code and aggregate results for the article:
 
-> Omar IA, Simsekler MCE, Sleptchenko A, Salah K, Omar M. *Routing Medication Safety Concerns Under Finite Capacity: A Pre-Deployment Diagnostic of Capacity, Priority and Information Limits.* Submitted to Reliability Engineering & System Safety, 2026.
+> Omar IA, Simsekler MCE, Sleptchenko A, Salah K, Omar M. *Closing the detection-to-action gap under finite human capacity: a pre-deployment test of safety-constrained alert routing.* Under review, 2026.
 
 The study routes each medication safety concern to one of four responses (suppression, passive notification, interruptive alert or pharmacist review) and applies three tests before deployment:
 
